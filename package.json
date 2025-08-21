@@ -1,0 +1,29 @@
+{
+    "name": "comision_74305",
+    "version": "1.0.0",
+    "description": "trabajo final backend I",
+    "homepage": "https://github.com/exaunien/Comision_74305#readme",
+    "bugs": {
+        "url": "https://github.com/exaunien/Comision_74305/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/exaunien/Comision_74305.git"
+    },
+    "license": "ISC",
+    "author": "Jorge Albariño",
+    "type": "module",
+    "main": "server.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node server.js",
+        "dev": "nodemon server.js"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.1",
+        "express": "^5.1.0",
+        "mongoose": "^8.17.2",
+        "mongoose-paginate-v2": "^1.9.1",
+        "nodemon": "^3.1.10"
+    }
+}
