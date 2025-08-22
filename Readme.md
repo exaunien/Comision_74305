@@ -18,7 +18,7 @@ Sistema backend robusto para la gestión de carritos y productos, persistencia e
         npm install
 
         3. Configura las variables de entorno
-        MONGO_URI=mongodb://localhost:27017/Servidor
+        MONGO_URL=mongodb://localhost:27017/Servidor
         PORT=8080
 
         4. Inicia el servidor
